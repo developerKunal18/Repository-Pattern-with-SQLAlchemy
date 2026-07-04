@@ -1,0 +1,49 @@
+🧠 Why This Is Important
+
+Without the Repository Pattern:
+Controller
+    │
+    ▼
+SQLAlchemy Queries
+
+Business logic and database logic are mixed together.
+
+With the Repository Pattern:
+Client
+   │
+   ▼
+Controller
+   │
+   ▼
+Repository
+   │
+   ▼
+Database
+
+Benefits:
+✅ Cleaner code
+✅ Easier testing
+✅ Better maintainability
+✅ Follows SOLID principles
+
+Used By :
+Django projects
+Flask enterprise applications
+FastAPI projects
+ASP.NET Core
+Java Spring Boot
+
+🛠 Tech Stack
+Python
+Flask
+SQLAlchemy
+SQLite
+
+📂 Project Structure
+repository-pattern-api/
+│
+├── app.py
+├── models.py
+├── repository.py
+├── requirements.txt
+└── README.md
